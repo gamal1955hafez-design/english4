@@ -9,7 +9,7 @@ const U5_LESSONS = {
   /* ======================= UNIT 5 · LESSON 1 ======================= */
   u5l1: {
     id: "u5l1", unit: 5, n: 1, kind: "talk", color: "coral",
-    en: "When I Grow Up...", ar: "عندما أكبر...", icon: "doctor",
+    en: "When I Grow Up", ar: "عندما أكبر", icon: "doctor",
     goals: [
       "أسمع حوارًا بين المعلمة وتلاميذها عن المهن وأفهمه.",
       "أسمّي المهن: doctor · nurse · teacher · engineer · firefighter · police officer.",
