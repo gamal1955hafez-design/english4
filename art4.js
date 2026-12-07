@@ -381,3 +381,340 @@ ART.glue = S(`${DEFS}${BG4("#FFF8EC")}
   </g>
   <path d="M140,80 q14,14 8,30 q-10,10 -16,-2 q-6,-16 8,-28 z" fill="#CFEBFF" stroke="${P.ink}" stroke-width="2.4"/>
 `);
+
+/* ================= unit 4 · Egypt, My Homeland ================= */
+
+/* ---------- pyramid ---------- */
+ART.pyramid = S(`${DEFS}${BG4("#FFF3D6")}
+  <rect x="0" y="150" width="200" height="50" fill="${P.sunD}" opacity=".45"/>
+  <circle cx="168" cy="40" r="16" fill="${P.sun}" stroke="${P.ink}" stroke-width="2.6"/>
+  <path d="M30,152 l46,-86 l46,86 z" fill="#E8C98A" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M76,66 l0,86" stroke="${P.ink}" stroke-width="2" opacity=".4"/>
+  <path d="M112,152 l34,-58 l34,58 z" fill="#DCB877" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M146,94 l0,58" stroke="${P.ink}" stroke-width="2" opacity=".4"/>
+  <path d="M14,152 l18,-30 l18,30 z" fill="#D3AE6B" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M0,152 l200,0" stroke="${P.ink}" stroke-width="3"/>
+`);
+
+/* ---------- the Nile with a felucca ---------- */
+ART.nileRiver = S(`${DEFS}${BG4("#EAF7FF")}
+  <circle cx="164" cy="38" r="15" fill="${P.sun}" stroke="${P.ink}" stroke-width="2.6"/>
+  <rect x="0" y="86" width="200" height="114" fill="${P.blue}" opacity=".35"/>
+  <path d="M0,96 q40,10 80,0 q40,-10 80,0 q20,6 40,0" fill="none" stroke="${P.blueD}" stroke-width="3" opacity=".7"/>
+  <path d="M0,140 q40,10 80,0 q40,-10 80,0 q20,6 40,0" fill="none" stroke="${P.blueD}" stroke-width="3" opacity=".5"/>
+  <path d="M52,132 q44,16 88,0 q-8,16 -44,16 q-36,0 -44,-16 z" fill="${P.wood}" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M96,132 l0,-62" stroke="${P.ink}" stroke-width="3"/>
+  <path d="M96,72 q34,20 30,58 l-30,0 z" fill="#FFFFFF" stroke="${P.ink}" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M96,72 q-20,16 -18,58" fill="#FFFFFF" stroke="${P.ink}" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M22,168 q-8,-26 4,-40 q12,14 6,40" fill="${P.green}" stroke="${P.ink}" stroke-width="2.4"/>
+  <path d="M172,168 q-8,-26 4,-40 q12,14 6,40" fill="${P.green}" stroke="${P.ink}" stroke-width="2.4"/>
+`);
+
+/* ---------- Cairo Tower ---------- */
+ART.cairoTower = S(`${DEFS}${BG4("#EAF4FF")}
+  ${cloud(40, 46, .7)}
+  <rect x="0" y="168" width="200" height="32" fill="${P.green}" opacity=".28"/>
+  <path d="M84,168 l6,-104 l20,0 l6,104 z" fill="#F2F0FA" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M80,64 l40,0 l-6,-16 l-28,0 z" fill="#E4E0F2" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="100" cy="44" rx="18" ry="10" fill="${P.teal}" stroke="${P.ink}" stroke-width="3"/>
+  <path d="M100,34 l0,-14" stroke="${P.ink}" stroke-width="3"/>
+  <circle cx="100" cy="16" r="5" fill="${P.coral}" stroke="${P.ink}" stroke-width="2.4"/>
+  <g stroke="${P.ink}" stroke-width="2.2" opacity=".5">
+    <path d="M92,80 l16,0 M90,100 l20,0 M88,120 l24,0 M86,140 l28,0"/>
+  </g>
+`);
+
+/* ---------- bazaar (Khan Al-Khalili) ---------- */
+ART.bazaar = S(`${DEFS}${BG4("#FFF6E4")}
+  <rect x="0" y="160" width="200" height="40" fill="${P.wood}" opacity=".5"/>
+  <path d="M20,160 l0,-34 l56,0 l0,34" fill="#FFF3D6" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M14,126 q34,-26 68,0" fill="${P.coral}" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M26,160 l0,-30 M46,160 l0,-30 M66,160 l0,-30" stroke="${P.ink}" stroke-width="2.4"/>
+  <path d="M124,160 l0,-30 l56,0 l0,30" fill="#FFF3D6" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M118,130 q34,-26 68,0" fill="${P.teal}" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="${P.sun}" stroke="${P.ink}" stroke-width="2">
+    <circle cx="140" cy="150" r="5"/><circle cx="156" cy="150" r="5"/><circle cx="172" cy="150" r="5"/>
+  </g>
+  <g fill="${P.coral}" stroke="${P.ink}" stroke-width="2">
+    <circle cx="36" cy="150" r="5"/><circle cx="52" cy="150" r="5"/>
+  </g>
+`);
+
+/* ---------- oasis (Siwa) ---------- */
+ART.oasis = S(`${DEFS}${BG4("#FFF3D6")}
+  <rect x="0" y="150" width="200" height="50" fill="${P.sunD}" opacity=".4"/>
+  <ellipse cx="100" cy="156" rx="60" ry="16" fill="${P.teal}" stroke="${P.ink}" stroke-width="3"/>
+  <ellipse cx="100" cy="154" rx="44" ry="9" fill="${P.mint}" opacity=".8"/>
+  <g stroke="${P.woodD}" stroke-width="7" stroke-linecap="round">
+    <path d="M44,152 l4,-46 M156,152 l-4,-44"/>
+  </g>
+  <g fill="${P.green}" stroke="${P.ink}" stroke-width="2.6">
+    <path d="M48,106 q-26,-14 -30,-34 q22,2 30,26 z"/>
+    <path d="M48,106 q26,-14 32,-34 q-24,2 -32,26 z"/>
+    <path d="M48,106 q-6,-30 4,-44 q12,16 6,42 z"/>
+    <path d="M152,108 q-26,-14 -30,-34 q22,2 30,26 z"/>
+    <path d="M152,108 q26,-14 32,-34 q-24,2 -32,26 z"/>
+  </g>
+  <circle cx="100" cy="60" r="16" fill="${P.sun}" stroke="${P.ink}" stroke-width="2.6"/>
+`);
+
+/* ---------- museum ---------- */
+ART.museum = S(`${DEFS}${BG4("#F4F1FF")}
+  <rect x="0" y="168" width="200" height="32" fill="${P.green}" opacity=".25"/>
+  <path d="M28,86 l72,-44 l72,44 z" fill="#EFEAFB" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="28" y="86" width="144" height="82" fill="#FFF7E6" stroke="${P.ink}" stroke-width="3"/>
+  <g fill="#EFEAFB" stroke="${P.ink}" stroke-width="2.8">
+    <rect x="44" y="98" width="14" height="60"/><rect x="72" y="98" width="14" height="60"/>
+    <rect x="100" y="98" width="14" height="60"/><rect x="128" y="98" width="14" height="60"/>
+    <rect x="156" y="98" width="12" height="60"/>
+  </g>
+  <rect x="18" y="164" width="164" height="10" rx="3" fill="#E4DEF5" stroke="${P.ink}" stroke-width="2.6"/>
+  <circle cx="100" cy="66" r="9" fill="${P.sun}" stroke="${P.ink}" stroke-width="2.4"/>
+`);
+
+/* ---------- hospital ---------- */
+ART.hospital = S(`${DEFS}${BG4("#F2FBFF")}
+  <rect x="0" y="168" width="200" height="32" fill="${P.green}" opacity=".25"/>
+  <rect x="34" y="54" width="132" height="114" rx="6" fill="#FFFFFF" stroke="${P.ink}" stroke-width="3"/>
+  <rect x="82" y="30" width="36" height="26" rx="4" fill="${P.coral}" stroke="${P.ink}" stroke-width="2.8"/>
+  <path d="M96,36 l0,14 M89,43 l14,0" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#EAF7FF" stroke="${P.ink}" stroke-width="2.4">
+    <rect x="50" y="72" width="26" height="22" rx="3"/><rect x="88" y="72" width="26" height="22" rx="3"/>
+    <rect x="126" y="72" width="26" height="22" rx="3"/><rect x="50" y="106" width="26" height="22" rx="3"/>
+    <rect x="126" y="106" width="26" height="22" rx="3"/>
+  </g>
+  <rect x="88" y="106" width="26" height="62" rx="3" fill="${P.teal}" stroke="${P.ink}" stroke-width="2.6"/>
+  <circle cx="108" cy="138" r="3" fill="${P.ink}"/>
+`);
+
+/* ---------- library ---------- */
+ART.library = S(`${DEFS}${BG4("#FFF8EC")}
+  <rect x="0" y="168" width="200" height="32" fill="${P.green}" opacity=".25"/>
+  <rect x="30" y="56" width="140" height="112" rx="6" fill="#FFF3D6" stroke="${P.ink}" stroke-width="3"/>
+  <rect x="46" y="76" width="50" height="46" rx="3" fill="#FFFFFF" stroke="${P.ink}" stroke-width="2.6"/>
+  <path d="M58,84 l0,30 M71,84 l0,30 M84,84 l0,30" stroke="${P.coral}" stroke-width="4"/>
+  <rect x="106" y="76" width="50" height="46" rx="3" fill="#FFFFFF" stroke="${P.ink}" stroke-width="2.6"/>
+  <path d="M118,84 l0,30 M131,84 l0,30 M144,84 l0,30" stroke="${P.teal}" stroke-width="4"/>
+  <rect x="88" y="128" width="24" height="40" rx="3" fill="${P.wood}" stroke="${P.ink}" stroke-width="2.6"/>
+  <path d="M76,56 l0,-18 l48,0 l0,18" fill="${P.coral}" stroke="${P.ink}" stroke-width="2.8" stroke-linejoin="round"/>
+`);
+
+/* ---------- post office ---------- */
+ART.postOffice = S(`${DEFS}${BG4("#F2FBFF")}
+  <rect x="0" y="168" width="200" height="32" fill="${P.green}" opacity=".25"/>
+  <rect x="32" y="70" width="136" height="98" rx="6" fill="#FFFFFF" stroke="${P.ink}" stroke-width="3"/>
+  <path d="M24,70 l76,-34 l76,34 z" fill="${P.blue}" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="64" y="96" width="72" height="46" rx="4" fill="#FFF7E6" stroke="${P.ink}" stroke-width="2.8"/>
+  <path d="M64,96 l36,26 l36,-26" fill="none" stroke="${P.ink}" stroke-width="2.8" stroke-linejoin="round"/>
+  <rect x="86" y="142" width="28" height="26" rx="3" fill="${P.blue}" stroke="${P.ink}" stroke-width="2.6"/>
+`);
+
+/* ---------- shopping mall ---------- */
+ART.shoppingMall = S(`${DEFS}${BG4("#FFF3F6")}
+  <rect x="0" y="168" width="200" height="32" fill="${P.green}" opacity=".25"/>
+  <rect x="24" y="62" width="152" height="106" rx="8" fill="#FFF7E6" stroke="${P.ink}" stroke-width="3"/>
+  <path d="M24,62 q76,-30 152,0" fill="${P.coral}" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="#FFFFFF" stroke="${P.ink}" stroke-width="2.6">
+    <rect x="40" y="88" width="34" height="34" rx="4"/><rect x="84" y="88" width="34" height="34" rx="4"/>
+    <rect x="128" y="88" width="34" height="34" rx="4"/>
+  </g>
+  <g fill="${P.teal}" opacity=".5">
+    <rect x="46" y="94" width="22" height="22"/><rect x="90" y="94" width="22" height="22"/><rect x="134" y="94" width="22" height="22"/>
+  </g>
+  <rect x="82" y="132" width="36" height="36" rx="4" fill="${P.purple}" stroke="${P.ink}" stroke-width="2.6"/>
+  <path d="M64,54 l0,-12 l16,0" stroke="${P.ink}" stroke-width="3" fill="none"/>
+`);
+
+/* ---------- tour guide ---------- */
+ART.tourGuide = S(`${DEFS}${BG4("#FFF8EC")}
+  <rect x="0" y="170" width="200" height="30" fill="${P.sunD}" opacity=".35"/>
+  <circle cx="86" cy="54" r="21" fill="${P.skinB}" stroke="${P.ink}" stroke-width="3"/>
+  <path d="M64,50 q6,-24 24,-24 q20,0 22,22 q-16,-8 -46,2 z" fill="${P.hairA}" stroke="${P.ink}" stroke-width="2.6"/>
+  <circle cx="78" cy="56" r="3.2" fill="${P.ink}"/><circle cx="95" cy="56" r="3.2" fill="${P.ink}"/>
+  <path d="M78,66 q8,6 16,0" stroke="${P.ink}" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <path d="M66,78 q20,-8 40,0 l8,84 l-56,0 z" fill="${P.teal}" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M108,84 q18,4 24,-10" stroke="${P.ink}" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+  <path d="M132,74 l0,-34" stroke="${P.ink}" stroke-width="3"/>
+  <path d="M132,42 l26,8 l-26,10 z" fill="${P.coral}" stroke="${P.ink}" stroke-width="2.6" stroke-linejoin="round"/>
+`);
+
+/* ---------- prepositions with a cat and a box ---------- */
+const boxCat = (catX, catY, boxX) => `
+  <rect x="${boxX}" y="96" width="76" height="60" rx="4" fill="${P.wood}" stroke="${P.ink}" stroke-width="3"/>
+  <path d="M${boxX},96 l38,-22 l38,22" fill="${P.woodD}" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="${catX}" cy="${catY + 26}" rx="22" ry="16" fill="${P.sunD}" stroke="${P.ink}" stroke-width="2.8"/>
+  <circle cx="${catX}" cy="${catY}" r="15" fill="${P.sunD}" stroke="${P.ink}" stroke-width="2.8"/>
+  <path d="M${catX - 13},${catY - 8} l-2,-12 l10,7 z M${catX + 13},${catY - 8} l2,-12 l-10,7 z" fill="${P.sunD}" stroke="${P.ink}" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="${catX - 5}" cy="${catY - 1}" r="2.6" fill="${P.ink}"/><circle cx="${catX + 5}" cy="${catY - 1}" r="2.6" fill="${P.ink}"/>
+  <path d="M${catX - 4},${catY + 6} q4,3 8,0" stroke="${P.ink}" stroke-width="2" fill="none" stroke-linecap="round"/>`;
+
+ART.prepInFront = S(`${DEFS}${BG4("#EFF8FF")}
+  <rect x="62" y="86" width="76" height="62" rx="4" fill="${P.wood}" stroke="${P.ink}" stroke-width="3"/>
+  <path d="M62,86 l38,-22 l38,22" fill="${P.woodD}" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="100" cy="140" rx="26" ry="18" fill="${P.sunD}" stroke="${P.ink}" stroke-width="2.8"/>
+  <circle cx="100" cy="112" r="17" fill="${P.sunD}" stroke="${P.ink}" stroke-width="2.8"/>
+  <path d="M85,104 l-3,-13 l11,8 z M115,104 l3,-13 l-11,8 z" fill="${P.sunD}" stroke="${P.ink}" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="94" cy="111" r="2.8" fill="${P.ink}"/><circle cx="106" cy="111" r="2.8" fill="${P.ink}"/>
+  <path d="M95,119 q5,4 10,0" stroke="${P.ink}" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <rect x="0" y="168" width="200" height="32" fill="${P.green}" opacity=".25"/>`);
+
+/* ---------- blog ---------- */
+ART.blog = S(`${DEFS}${BG4("#F2FBFF")}
+  <rect x="26" y="34" width="148" height="132" rx="10" fill="#FFFFFF" stroke="${P.ink}" stroke-width="3"/>
+  <rect x="40" y="48" width="120" height="14" rx="5" fill="${P.coral}"/>
+  <rect x="40" y="72" width="60" height="52" rx="4" fill="${P.teal}" opacity=".35" stroke="${P.ink}" stroke-width="2.4"/>
+  <path d="M48,116 l16,-20 l12,14 l10,-10 l12,16 z" fill="${P.green}" stroke="${P.ink}" stroke-width="2" stroke-linejoin="round"/>
+  <g stroke="${P.ink}" stroke-width="2.6" stroke-linecap="round" opacity=".65">
+    <path d="M110,76 l50,0 M110,90 l50,0 M110,104 l38,0 M40,136 l120,0 M40,150 l84,0"/>
+  </g>
+  <path d="M40,166 l120,0" stroke="${P.ink}" stroke-width="0"/>
+  <rect x="40" y="34" width="0" height="0"/>
+`);
+
+/* ---------- leaflet ---------- */
+ART.leaflet = S(`${DEFS}${BG4("#FFF8EC")}
+  <path d="M34,28 l62,10 l0,140 l-62,-10 z" fill="#FFFFFF" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M96,38 l64,-10 l0,140 l-64,10 z" fill="#FFF3D6" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="44" y="52" width="42" height="12" rx="4" fill="${P.coral}"/>
+  <rect x="44" y="76" width="42" height="34" rx="4" fill="${P.teal}" opacity=".35" stroke="${P.ink}" stroke-width="2.2"/>
+  <g stroke="${P.ink}" stroke-width="2.4" stroke-linecap="round" opacity=".6">
+    <path d="M44,122 l42,0 M44,136 l42,0 M44,150 l30,0"/>
+  </g>
+  <rect x="106" y="50" width="44" height="10" rx="4" fill="${P.teal}"/>
+  <g stroke="${P.ink}" stroke-width="2.4" stroke-linecap="round" opacity=".6">
+    <path d="M106,74 l44,0 M106,88 l44,0 M106,102 l34,0 M106,120 l44,0 M106,134 l40,0"/>
+  </g>
+`);
+
+/* ---------- pear ---------- */
+ART.pear = S(`${DEFS}${BG4("#F4FBF0")}
+  <path d="M100,54 q13,0 17,20 q3,14 13,24 q15,15 13,35 q-2,27 -43,27 q-41,0 -43,-27 q-2,-20 13,-35 q10,-10 13,-24 q4,-20 17,-20 z" fill="#DCE97F" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M100,54 l0,-20" stroke="${P.woodD}" stroke-width="4" stroke-linecap="round"/>
+  <path d="M102,40 q16,-12 26,-2 q-12,12 -26,2 z" fill="${P.green}" stroke="${P.ink}" stroke-width="2.4"/>
+  <path d="M84,96 q-8,24 2,44" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round" opacity=".65"/>
+`);
+
+/* ---------- pin ---------- */
+ART.pin = S(`${DEFS}${BG4("#FFF3F6")}
+  <path d="M100,52 l14,0 l0,44 l14,14 l0,10 l-56,0 l0,-10 l14,-14 z" fill="${P.coral}" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M100,52 l14,0 l0,-8 l-14,0 z" fill="#D9D4E6" stroke="${P.ink}" stroke-width="2.4"/>
+  <path d="M100,120 l0,58" stroke="${P.ink}" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="100" cy="90" r="8" fill="#FFFFFF" opacity=".6"/>
+`);
+
+/* ---------- pond ---------- */
+ART.pond = S(`${DEFS}${BG4("#EFFAF3")}
+  <ellipse cx="100" cy="126" rx="86" ry="52" fill="${P.blue}" opacity=".4" stroke="${P.ink}" stroke-width="3"/>
+  <ellipse cx="100" cy="126" rx="62" ry="34" fill="${P.teal}" opacity=".35"/>
+  <g fill="#FFFFFF" stroke="${P.ink}" stroke-width="2.6">
+    <ellipse cx="72" cy="120" rx="16" ry="11"/><circle cx="56" cy="108" r="8"/>
+    <ellipse cx="132" cy="136" rx="14" ry="10"/><circle cx="118" cy="126" r="7"/>
+  </g>
+  <path d="M50,102 l-6,-6 l12,0 z M124,120 l-6,-6 l12,0 z" fill="${P.sun}" stroke="${P.ink}" stroke-width="2"/>
+  <g stroke="${P.greenD}" stroke-width="4" stroke-linecap="round">
+    <path d="M18,168 q4,-24 16,-30 M182,166 q-4,-22 -16,-28"/>
+  </g>
+`);
+
+/* ---------- pan ---------- */
+ART.pan = S(`${DEFS}${BG4("#FFF8EC")}
+  <ellipse cx="88" cy="104" rx="56" ry="40" fill="#4A4458" stroke="${P.ink}" stroke-width="3"/>
+  <ellipse cx="88" cy="100" rx="44" ry="30" fill="#6C657C" stroke="${P.ink}" stroke-width="2.6"/>
+  <ellipse cx="88" cy="100" rx="26" ry="17" fill="#FFFFFF" stroke="${P.ink}" stroke-width="2.6"/>
+  <circle cx="88" cy="100" r="10" fill="${P.sun}" stroke="${P.ink}" stroke-width="2.4"/>
+  <path d="M144,104 l44,-16 q8,2 6,10 l-44,20" fill="${P.wood}" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M56,74 q10,-10 22,-4" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round" opacity=".5"/>
+`);
+
+/* ---------- bat ---------- */
+ART.bat = S(`${DEFS}${BG4("#F1F0FA")}
+  <ellipse cx="100" cy="104" rx="20" ry="26" fill="#5A4A72" stroke="${P.ink}" stroke-width="3"/>
+  <path d="M80,92 q-40,-20 -62,6 q26,4 30,22 q10,-14 32,-8 z" fill="#6E5C8A" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M120,92 q40,-20 62,6 q-26,4 -30,22 q-10,-14 -32,-8 z" fill="#6E5C8A" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M88,82 l-6,-18 l16,10 z M112,82 l6,-18 l-16,10 z" fill="#5A4A72" stroke="${P.ink}" stroke-width="2.6" stroke-linejoin="round"/>
+  <circle cx="93" cy="100" r="3" fill="${P.sun}"/><circle cx="107" cy="100" r="3" fill="${P.sun}"/>
+  <path d="M94,114 q6,5 12,0" stroke="#FFFFFF" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+`);
+
+/* ---------- big number ---------- */
+ART.bigNumber = S(`${DEFS}${BG4("#F2FBFF")}
+  <rect x="18" y="58" width="164" height="84" rx="12" fill="#FFFFFF" stroke="${P.ink}" stroke-width="3"/>
+  <text x="100" y="112" text-anchor="middle" font-family="Verdana,Arial,sans-serif" font-size="27" font-weight="bold" fill="${P.ink}">1,000,000,000</text>
+  <rect x="44" y="34" width="112" height="16" rx="6" fill="${P.teal}"/>
+  <g fill="${P.coral}" opacity=".8">
+    <circle cx="40" cy="160" r="6"/><circle cx="68" cy="160" r="6"/><circle cx="96" cy="160" r="6"/><circle cx="124" cy="160" r="6"/><circle cx="152" cy="160" r="6"/>
+  </g>
+`);
+
+/* ---------- population ---------- */
+ART.population = S(`${DEFS}${BG4("#FFF6EF")}
+  <g fill="${P.skinA}" stroke="${P.ink}" stroke-width="2.6">
+    <circle cx="48" cy="76" r="16"/><circle cx="100" cy="64" r="16"/><circle cx="152" cy="76" r="16"/>
+    <circle cx="72" cy="118" r="15"/><circle cx="128" cy="118" r="15"/>
+  </g>
+  <g fill="${P.teal}" stroke="${P.ink}" stroke-width="2.6">
+    <path d="M26,160 q0,-40 22,-40 q22,0 22,40 z"/>
+    <path d="M78,160 q0,-40 22,-40 q22,0 22,40 z"/>
+    <path d="M130,160 q0,-40 22,-40 q22,0 22,40 z"/>
+  </g>
+`);
+
+/* ---------- Egypt map ---------- */
+ART.egyptMap = S(`${DEFS}${BG4("#EAF7FF")}
+  <path d="M44,28 l96,0 l18,40 l-14,58 l-40,46 l-40,-30 l-16,-52 z" fill="#F5E6B8" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M118,26 l22,42 l-14,58 l-22,44" fill="none" stroke="${P.blue}" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="76" cy="96" r="6" fill="${P.coral}" stroke="${P.ink}" stroke-width="2"/>
+  <circle cx="96" cy="140" r="6" fill="${P.coral}" stroke="${P.ink}" stroke-width="2"/>
+  <circle cx="112" cy="60" r="6" fill="${P.coral}" stroke="${P.ink}" stroke-width="2"/>
+  <path d="M150,150 l14,-10 l0,20 z" fill="${P.coral}" stroke="${P.ink}" stroke-width="2" stroke-linejoin="round"/>
+`);
+
+/* ---------- monument: the Sphinx-like guard ---------- */
+ART.monument = S(`${DEFS}${BG4("#FFF3D6")}
+  <rect x="0" y="160" width="200" height="40" fill="${P.sunD}" opacity=".45"/>
+  <path d="M44,160 l0,-56 q0,-40 56,-40 q56,0 56,40 l0,56 z" fill="#E0C48C" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M56,86 q44,-30 88,0 q-14,26 -44,26 q-30,0 -44,-26 z" fill="#EFDCB4" stroke="${P.ink}" stroke-width="2.6" stroke-linejoin="round"/>
+  <circle cx="84" cy="96" r="4.5" fill="${P.ink}"/><circle cx="116" cy="96" r="4.5" fill="${P.ink}"/>
+  <path d="M92,112 q8,6 16,0" stroke="${P.ink}" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <path d="M30,160 l0,-20 l14,0 l0,20 M156,160 l0,-20 l14,0 l0,20" fill="#E0C48C" stroke="${P.ink}" stroke-width="2.6"/>
+`);
+
+/* ---------- prepositions, restored ---------- */
+ART.prepNextTo = S(`${DEFS}${BG4("#EFF8FF")}
+  ${boxCat(44, 86, 96)}
+  <rect x="0" y="168" width="200" height="32" fill="${P.green}" opacity=".25"/>
+`);
+
+ART.prepBetween = S(`${DEFS}${BG4("#EFF8FF")}
+  <rect x="18" y="96" width="56" height="60" rx="4" fill="${P.wood}" stroke="${P.ink}" stroke-width="3"/>
+  <rect x="126" y="96" width="56" height="60" rx="4" fill="${P.wood}" stroke="${P.ink}" stroke-width="3"/>
+  <ellipse cx="100" cy="120" rx="20" ry="15" fill="${P.sunD}" stroke="${P.ink}" stroke-width="2.8"/>
+  <circle cx="100" cy="96" r="14" fill="${P.sunD}" stroke="${P.ink}" stroke-width="2.8"/>
+  <path d="M88,89 l-2,-11 l9,6 z M112,89 l2,-11 l-9,6 z" fill="${P.sunD}" stroke="${P.ink}" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="95" cy="95" r="2.4" fill="${P.ink}"/><circle cx="105" cy="95" r="2.4" fill="${P.ink}"/>
+  <rect x="0" y="168" width="200" height="32" fill="${P.green}" opacity=".25"/>
+`);
+
+ART.prepBehind = S(`${DEFS}${BG4("#EFF8FF")}
+  <g opacity=".85">
+    <ellipse cx="100" cy="104" rx="22" ry="16" fill="${P.sunD}" stroke="${P.ink}" stroke-width="2.8"/>
+    <circle cx="100" cy="78" r="15" fill="${P.sunD}" stroke="${P.ink}" stroke-width="2.8"/>
+    <path d="M88,71 l-2,-12 l10,7 z M112,71 l2,-12 l-10,7 z" fill="${P.sunD}" stroke="${P.ink}" stroke-width="2.2" stroke-linejoin="round"/>
+  </g>
+  <rect x="58" y="96" width="84" height="62" rx="4" fill="${P.wood}" stroke="${P.ink}" stroke-width="3"/>
+  <path d="M58,96 l42,-24 l42,24" fill="${P.woodD}" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="0" y="168" width="200" height="32" fill="${P.green}" opacity=".25"/>
+`);
+
+/* ---------- mountain with a small monastery (St. Catherine) ---------- */
+ART.mountain = S(`${DEFS}${BG4("#EAF4FF")}
+  ${cloud(44, 40, .7)}
+  <path d="M-6,176 l58,-96 l34,44 l30,-40 l84,92 z" fill="#B9A9C9" stroke="${P.ink}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M52,80 l18,28 l-12,10 z" fill="#FFFFFF" opacity=".8"/>
+  <path d="M116,84 l16,22 l-12,8 z" fill="#FFFFFF" opacity=".8"/>
+  <rect x="78" y="140" width="46" height="34" rx="3" fill="#FFF3D6" stroke="${P.ink}" stroke-width="2.8"/>
+  <path d="M74,140 l27,-18 l27,18 z" fill="${P.coral}" stroke="${P.ink}" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M101,122 l0,-14" stroke="${P.ink}" stroke-width="2.6"/>
+  <rect x="94" y="152" width="14" height="22" rx="2" fill="${P.wood}" stroke="${P.ink}" stroke-width="2.2"/>
+  <rect x="0" y="174" width="200" height="26" fill="${P.sunD}" opacity=".4"/>
+`);
