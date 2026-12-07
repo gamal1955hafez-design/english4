@@ -240,11 +240,11 @@ const U2_LESSONS = {
   /* ======================= UNIT 2 · LESSON 5 ======================= */
   u2l5: {
     id: "u2l5", unit: 2, n: 5, kind: "phonics", color: "mint",
-    en: "Phonics: /f/ and /v/", ar: "الصوتان /f/ و /v/", icon: "frog",
+    en: "Phonics: The /f/ and /v/ Sounds", ar: "الصوتيات: الصوتان /f/ و /v/ معًا", icon: "frog",
     goals: [
-      "أسمع الفرق بين الصوتين /f/ و /v/.",
-      "أقرأ كلمات بها /f/ مثل frog · flag · forest.",
-      "أقرأ كلمات بها /v/ مثل van · violin · view."
+      "أسمع الفرق بين الصوتين /f/ و /v/ جيدًا.",
+      "أقرأ كلمات بها الصوت /f/ مثل frog · flag · forest.",
+      "أقرأ كلمات بها الصوت /v/ مثل van · violin · view."
     ],
     vocab: [
       { w: "frog", syl: ["frog"], ar: "ضفدع", art: "frog" },
