@@ -11,7 +11,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;",
 const LATRUN = /[A-Za-z][A-Za-z0-9_'\u2019\-]*(?:(?:[ \t\u00a0]*[\u00b7,;:.!?\-][ \t\u00a0]*|[ \t\u00a0]+)[A-Za-z0-9_][A-Za-z0-9_'\u2019\-]*)*[.!?]?/g;
 const mix = s => esc(s)
   .replace(/\s*\u00b7\s*/g, "\u00a0\u00b7 ")
-  .replace(LATRUN, m => `<bdi dir="ltr">${m}</bdi>`);
+  .replace(LATRUN, m => `\u200F<bdi dir="ltr">${m}</bdi>\u200F`);
 const el = id => document.getElementById(id);
 
 function toast(msg) {
