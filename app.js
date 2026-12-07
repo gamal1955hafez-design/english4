@@ -590,7 +590,7 @@ function viewBank() {
   return `<div class="screen">
     ${topbar("#/", "التقييمات", BANK.en)}
     <div class="unit-head">
-      <div class="badge">${ART.board}</div>
+      <div class="badge">${ART.assess || ART.board}</div>
       <div><h2>${esc(BANK.en)}</h2><p>${esc(BANK.ar)}</p></div>
     </div>
     <div class="section-title"><span class="dot"></span> تدريبات على كل الوحدات</div>
@@ -603,7 +603,7 @@ function viewBankGroup(G) {
   return `<div class="screen">
     ${topbar(G.back || "#/bank", G.kicker || ("تدريب " + G.n), G.en)}
     <div class="unit-head">
-      <div class="badge">${ART.board}</div>
+      <div class="badge">${ART.assess || ART.board}</div>
       <div><h2>${esc(G.en)}</h2><p>${esc(G.ar)}</p></div>
     </div>
     <div id="quizRoot"></div>
